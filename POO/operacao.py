@@ -1,0 +1,8 @@
+
+class Deposito:
+    def __init__(self, valor):
+        self._valor = valor
+
+class Saque:
+    def __init__(self, valor):
+        self._valor = valor
